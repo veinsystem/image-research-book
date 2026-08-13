@@ -5,6 +5,7 @@ node_modules/
 dist/
 out/
 coverage/
+*.tsbuildinfo
 
 # Local Cloudflare state and generated logs
 .wrangler/
