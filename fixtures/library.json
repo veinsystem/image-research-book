@@ -1,0 +1,21 @@
+{
+  "libraries": [
+    {
+      "id": "legacy",
+      "images": [
+        { "id": "img-surface-01", "title": "Soft structure study", "tags": ["material", "neutral"] },
+        { "id": "img-color-02", "title": "Seasonal color rhythm", "tags": ["color", "editorial"] }
+      ],
+      "boards": [
+        { "id": "board-direction-01", "name": "Quiet utility", "imageIds": ["img-surface-01", "img-color-02"] }
+      ]
+    },
+    {
+      "id": "fixture-library-b",
+      "images": [
+        { "id": "img-type-03", "title": "Typography pace", "tags": ["type", "layout"] }
+      ],
+      "boards": []
+    }
+  ]
+}

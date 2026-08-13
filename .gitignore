@@ -1,0 +1,21 @@
+# Dependencies and build output
+node_modules/
+.next/
+.vinext/
+dist/
+out/
+coverage/
+
+# Local Cloudflare state and generated logs
+.wrangler/
+*.log
+
+# Secrets: only the documented example may be committed
+.env*
+!.env.example
+*.pem
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/

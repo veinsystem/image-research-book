@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-label="Fictional research board sharing screen">
+  <rect width="1200" height="760" fill="#1c1c1a"/>
+  <text x="78" y="88" fill="#f5f1e8" font-family="Arial, sans-serif" font-size="16">RESEARCH BOARD / FICTIONAL FIXTURE</text>
+  <text x="78" y="144" fill="#f5f1e8" font-family="Georgia, serif" font-size="48">Quiet utility</text>
+  <text x="78" y="181" fill="#a8a399" font-family="Arial, sans-serif" font-size="15">A focused selection for material, proportion, and retail mood.</text>
+  <rect x="78" y="224" width="442" height="458" rx="20" fill="#d3c2a7"/>
+  <path d="M78 556 228 332l87 117 65-91 140 198v126H78Z" fill="#53675b"/>
+  <circle cx="426" cy="316" r="43" fill="#ca704d"/>
+  <rect x="542" y="224" width="258" height="216" rx="20" fill="#f4eee3"/>
+  <path d="M577 260h188v144H577z" fill="#232321"/>
+  <path d="M600 282h142v13H600zm0 29h98v13H600zm0 58h142v8H600z" fill="#d1b996"/>
+  <rect x="822" y="224" width="300" height="216" rx="20" fill="#c8704e"/>
+  <circle cx="972" cy="332" r="72" fill="none" stroke="#f4dfc8" stroke-width="22"/>
+  <rect x="542" y="462" width="580" height="220" rx="20" fill="#55695d"/>
+  <path d="M579 638 674 508l67 91 59-71 84 110Z" fill="#cbb590"/>
+  <text x="921" y="528" fill="#f5f1e8" font-family="Georgia, serif" font-size="29">selected,</text>
+  <text x="921" y="565" fill="#f5f1e8" font-family="Georgia, serif" font-size="29">not scattered.</text>
+  <rect x="921" y="605" width="146" height="38" rx="19" fill="#f5f1e8"/>
+  <text x="949" y="630" fill="#1c1c1a" font-family="Arial, sans-serif" font-size="13">Library-safe board</text>
+</svg>

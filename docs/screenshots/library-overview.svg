@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-label="Fictional Image Research Book Library screen">
+  <rect width="1200" height="760" fill="#e9e5dc"/>
+  <rect x="90" y="48" width="1020" height="664" rx="26" fill="#f8f5ee" stroke="#cbc5b9"/>
+  <rect x="90" y="48" width="280" height="664" rx="26" fill="#191917"/>
+  <text x="132" y="112" fill="#f8f5ee" font-family="Arial, sans-serif" font-size="25" font-weight="700">Image Research Book</text>
+  <text x="132" y="150" fill="#a8a399" font-family="Arial, sans-serif" font-size="14">VISUAL RESEARCH / FIXTURE</text>
+  <rect x="120" y="194" width="220" height="48" rx="13" fill="#f8f5ee"/>
+  <text x="151" y="225" fill="#191917" font-family="Arial, sans-serif" font-size="16">Library</text>
+  <text x="151" y="281" fill="#c7c1b5" font-family="Arial, sans-serif" font-size="16">Boards</text>
+  <text x="151" y="337" fill="#c7c1b5" font-family="Arial, sans-serif" font-size="16">Invite &amp; privacy</text>
+  <rect x="120" y="589" width="220" height="82" rx="16" fill="#282824"/>
+  <circle cx="151" cy="621" r="8" fill="#80a184"/>
+  <text x="172" y="626" fill="#f8f5ee" font-family="Arial, sans-serif" font-size="14">Library isolated</text>
+  <text x="151" y="650" fill="#9d988e" font-family="Arial, sans-serif" font-size="12">fictional data only</text>
+  <text x="414" y="110" fill="#191917" font-family="Arial, sans-serif" font-size="34" font-weight="700">Collect → organize → select</text>
+  <text x="414" y="143" fill="#6d685f" font-family="Arial, sans-serif" font-size="15">8 references · 4 themes · mobile capture ready</text>
+  <rect x="414" y="174" width="288" height="220" rx="18" fill="#d5c7b1"/>
+  <path d="M414 338 515 232l67 72 50-47 70 81v56H414Z" fill="#705f50"/>
+  <circle cx="644" cy="226" r="27" fill="#cf7650"/>
+  <rect x="720" y="174" width="350" height="220" rx="18" fill="#52685b"/>
+  <path d="M759 205h111v157H759z" fill="#f1eadf"/>
+  <path d="M892 205h139v63H892z" fill="#cf7650"/>
+  <path d="M892 282h139v80H892z" fill="#c5b294"/>
+  <rect x="414" y="412" width="208" height="244" rx="18" fill="#c96f4c"/>
+  <circle cx="518" cy="513" r="58" fill="none" stroke="#f3dfc7" stroke-width="18"/>
+  <rect x="640" y="412" width="208" height="244" rx="18" fill="#c7b28f"/>
+  <path d="m669 608 64-153 34 81 30-56 25 128Z" fill="#4f6256"/>
+  <rect x="866" y="412" width="204" height="244" rx="18" fill="#222220"/>
+  <text x="895" y="481" fill="#f8f5ee" font-family="Georgia, serif" font-size="28">quiet</text>
+  <text x="895" y="518" fill="#f8f5ee" font-family="Georgia, serif" font-size="28">utility</text>
+  <line x1="895" y1="555" x2="1034" y2="555" stroke="#c96f4c" stroke-width="4"/>
+  <text x="430" y="376" fill="#f8f5ee" font-family="Arial, sans-serif" font-size="13">material · neutral</text>
+  <text x="738" y="376" fill="#f8f5ee" font-family="Arial, sans-serif" font-size="13">color · editorial</text>
+</svg>
