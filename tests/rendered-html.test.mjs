@@ -5,17 +5,22 @@ import test from "node:test";
 const read = (path) => readFile(new URL(path, import.meta.url), "utf8");
 
 test("keeps the public build independent from production hosting metadata", async () => {
-  const [vite, wrangler, gitignore] = await Promise.all([
+  const [vite, wrangler, gitignore, database, workerTypes] = await Promise.all([
     read("../vite.config.ts"),
     read("../wrangler.example.jsonc"),
     read("../.gitignore"),
+    read("../db/index.ts"),
+    read("../worker-configuration.d.ts"),
   ]);
   assert.match(vite, /image-research-book-local/);
   assert.match(wrangler, /replace-with-your-d1-name/);
   assert.match(wrangler, /00000000-0000-4000-8000-000000000000/);
   assert.match(gitignore, /\.env\*/);
   assert.match(gitignore, /!\.env\.example/);
-  assert.doesNotMatch(`${vite}\n${wrangler}`, /custom_domain|routes\s*:/);
+  assert.match(database, /wrangler\.example\.jsonc/);
+  assert.match(workerTypes, /interface Env/);
+  assert.match(workerTypes, /DB: D1Database/);
+  assert.doesNotMatch(`${vite}\n${wrangler}\n${database}`, /\.openai\/hosting\.json|custom_domain|routes\s*:/);
 });
 
 test("applies no-referrer and browser security headers at the Worker boundary", async () => {

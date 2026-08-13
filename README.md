@@ -85,6 +85,7 @@ npm run dev
 
 ```bash
 npm run lint
+npm run typecheck
 npm test
 npm run build
 npm run security:scan
@@ -94,7 +95,7 @@ npm start
 npm run test:ci
 ```
 
-自動テストは、legacy／device互換、inviteのhash・期限・利用・失効、URL tokenのsession交換、Library越境、権限、画像形式・破損・容量・寸法・timeout、EXIF除去、R2／D1片側失敗、架空fixtureだけの一連操作を確認します。GitHub Actionsでも同じ検証とgitleaksを実行します。
+自動テストは、legacy／device互換、inviteのhash・期限・利用・失効、URL tokenのsession交換、Library越境、権限、画像形式・破損・容量・寸法・timeout、EXIF除去、R2／D1片側失敗、架空fixtureだけの一連操作を確認します。GitHub Actionsでも型検査を含む同じ検証とgitleaksを実行します。
 
 ## 制約とロードマップ
 
